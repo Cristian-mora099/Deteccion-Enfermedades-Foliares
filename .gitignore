@@ -1,0 +1,33 @@
+# Archivos temporales
+*.tmp
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Visual Studio Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Conjuntos de datos
+datasets/
+data/
+
+# Modelos y entrenamientos
+runs/
+weights/
+*.pt
+*.onnx
+
+# Variables de entorno
+.env
+
+# Archivos comprimidos
+*.zip
+*.rar
